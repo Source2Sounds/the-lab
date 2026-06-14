@@ -1,0 +1,47 @@
+{
+  "cli": "Source2Viewer-CLI",
+  "collision_policy": "suffix",
+  "game": {
+    "description": "The Lab Sound Files",
+    "install_names": [
+      "The Lab"
+    ],
+    "slug": "the-lab",
+    "title": "The Lab"
+  },
+  "generated_at": "2026-06-14T01:16:47.349897+00:00",
+  "include_maps": true,
+  "install": {
+    "directory": "The Lab",
+    "steam_common_folder": "<local Steam common folder>"
+  },
+  "primary_only": true,
+  "totals": {
+    "collisions": 0,
+    "duplicates": 0,
+    "written": 716
+  },
+  "vpks": [
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "RobotRepair/core/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 20
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "RobotRepair/portal2_imported/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 0
+    },
+    {
+      "collisions": 0,
+      "duplicates": 0,
+      "path": "RobotRepair/vr/pak01_dir.vpk",
+      "returncode": 0,
+      "written": 696
+    }
+  ]
+}
